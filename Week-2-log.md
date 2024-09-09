@@ -1,5 +1,6 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ---- | ---------------- | ------- | --------------- |
+| 09/04/24 | Read tutorials for running Stable Diffusion locally | IC | 45 |
 | 09/06/24 | Admin/management stuff | IC & OC | 120 |
 | 09/07/24 | Talked to Prof Margapuri about being our project advisor | OC | 30 |
 
