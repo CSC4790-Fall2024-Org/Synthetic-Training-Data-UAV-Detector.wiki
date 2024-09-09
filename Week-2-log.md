@@ -5,4 +5,4 @@
 | 09/07/24 | Talked to Prof Margapuri about being our project advisor | OC | 30 |
 
 
-This was an extremely chaotic week, john was sick for most of it and Max was running around like a chicken with his head cut off becuase of work, job interviews/applications, and generally poor start-of-semester time management. 
+This was an extremely chaotic week, John was violently ill for most of it and Max was running around like a chicken with his head cut off because of work, job interviews/applications, and generally poor start-of-semester time management. 
