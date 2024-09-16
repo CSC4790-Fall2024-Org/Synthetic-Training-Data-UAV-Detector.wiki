@@ -1,0 +1,7 @@
+Our central question is: can we train a ground-based optical UAV detector on tailored synthetic images?
+
+We are investigating this because of a project we began this summer wherein we are attempting to create and sell a small-scale automated turret for engaging incoming SUAS and loitering munitions. This comes after reading about the massive casualties such airborne weapons are inflicting on both sides in the Russia-Ukraine War; currently soldiers are engaging the drones with spotlights and manually-aimed shotguns. The US defense industry seems to focus overwhelmingly on highly complex electronic warfare systems for engaging enemy UAV's, we see a value in   developing a simpler, cheaper system to kinetically engage them with an optically-guided shotgun. in our initial investigations, we determined that good training data was not available on the internet, so we are doing this research to determine the feasibility of training models on AI-generated images intended to replicate what the system would see in operational use. 
+
+We plan to use stable diffusion as our primary generative model; it is well-known, was available for free web download, and can run locally on the PC Max purchased for this project. We hope to use scripting through a command line interface to automate the generation of large batches of images. Once we are able to generate sets of decent images, we will begin efforts to train image-detection models on them and document the results. 
+
+our buddy team suggested using cloud compute services instead of running it locally. 
