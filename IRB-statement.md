@@ -1,0 +1,1 @@
+The military focus of our research requires ethical practices beyond the minimum for academic research. However, for this project, we are only evaluating the feasibility of optical UAV detectors trained on synthetic data. Human subjects are not involved in any capacity. As a result, we must conclude our project is IRB exempt. 
