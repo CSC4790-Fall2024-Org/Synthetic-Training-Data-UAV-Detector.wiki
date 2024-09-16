@@ -1,0 +1,1 @@
+Our entire project revolves around creating our own data. As such, we will not be using datasets from the web. The sets of generated images will be stored primarily on Max's desktop PC in a folder which will be synced with google drive and shared with John. Max hopes to set up remote access to the machine but has so far been unsuccessful in doing so. 
