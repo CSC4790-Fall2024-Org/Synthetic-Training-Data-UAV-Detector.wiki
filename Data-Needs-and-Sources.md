@@ -1,1 +1,3 @@
-Our entire project revolves around creating our own data. As such, we will not be using datasets from the web. The sets of generated images will be stored primarily on Max's desktop PC in a folder which will be synced with google drive and shared with John. Max hopes to set up remote access to the machine but has so far been unsuccessful in doing so. 
+Our entire project revolves around creating our own data. The sets of generated images will be stored primarily on Max's desktop PC in a folder which will be synced with google drive and shared with John. Max hopes to set up remote access to the machine but has so far been unsuccessful in doing so. 
+
+We may, however, compare a model trained on synthetic data to one trained on this Chinese dataset of images showing UAVs in-flight, or use it for test data. https://github.com/ZhaoJ9014/Anti-UAV
