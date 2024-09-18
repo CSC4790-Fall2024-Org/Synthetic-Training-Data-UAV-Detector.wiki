@@ -1,5 +1,5 @@
 
-
+### This was prepared with substantial assistance from Claude. 
 
 ### Barisic, Antonella, Frano Petric, and Stjepan Bogdan. "Sim2Air - Synthetic Aerial Dataset for UAV Monitoring." *IEEE Robotics and Automation Letters* 7, no. 2 (2022): 3124-3131. https://doi.org/10.1109/LRA.2022.3147337.
 
