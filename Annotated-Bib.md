@@ -19,7 +19,7 @@ Potential Contributions:
 
 
 
-Wisniewski, Mariusz, Zeeshan A. Rana, and Ivan Petrunin. "Drone Model Classification Using Convolutional Neural Network Trained on Synthetic Data." *Journal of Imaging* 8, no. 8 (2022): 218. https://doi.org/10.3390/jimaging8080218.
+## # Wisniewski, Mariusz, Zeeshan A. Rana, and Ivan Petrunin. "Drone Model Classification Using Convolutional Neural Network Trained on Synthetic Data." *Journal of Imaging* 8, no. 8 (2022): 218. https://doi.org/10.3390/jimaging8080218.
 
 Summary:
 This paper presents a convolutional neural network (CNN) for identifying drone models in real-life videos, trained exclusively on synthetic images. The authors developed a method to generate synthetic drone images using domain randomization, varying parameters such as model textures, background images, and orientation. They classified three common drone models: DJI Phantom, DJI Mavic, and DJI Inspire. The CNN was tested on the Anti-UAV dataset, a real-life dataset of flying drones. The proposed method achieved an overall accuracy of 92.4%, precision of 88.8%, recall of 88.6%, and an f1 score of 88.7% when tested on the real-life dataset.
