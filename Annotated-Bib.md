@@ -1,4 +1,7 @@
-Barisic, Antonella, Frano Petric, and Stjepan Bogdan. "Sim2Air - Synthetic Aerial Dataset for UAV Monitoring." *IEEE Robotics and Automation Letters* 7, no. 2 (2022): 3124-3131. https://doi.org/10.1109/LRA.2022.3147337.
+
+
+
+# Barisic, Antonella, Frano Petric, and Stjepan Bogdan. "Sim2Air - Synthetic Aerial Dataset for UAV Monitoring." *IEEE Robotics and Automation Letters* 7, no. 2 (2022): 3124-3131. https://doi.org/10.1109/LRA.2022.3147337.
 
 Summary:
 This paper introduces a novel approach to generating synthetic aerial datasets for UAV monitoring using texture randomization to emphasize shape-based object representation. The authors developed a procedural pipeline using Blender to create diverse datasets with variations in 3D models, backgrounds, lighting conditions, camera angles, and distances. They applied unrealistic textures to UAV models to guide object detectors towards shape-based detection, addressing challenges specific to aerial object detection such as long-range detection and varying illumination conditions.
