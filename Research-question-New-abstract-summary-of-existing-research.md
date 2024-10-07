@@ -5,3 +5,5 @@ We are investigating this because of a project we began this summer wherein we a
 We plan to use stable diffusion as our primary generative model; it is well-known, was available for free web download, and can run locally on the PC Max purchased for this project. We hope to use scripting through a command line interface to automate the generation of large batches of images. Once we are able to generate sets of decent images, we will begin efforts to train image-detection models on them and document the results. 
 
 our buddy team suggested using cloud compute services instead of running it locally. 
+
+10/06/2024: as we reach release two, we're still ok with this abstract. Project is chugging along on schedule despite some setbacks and we expect to hit some major milestones very soon.
