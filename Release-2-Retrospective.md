@@ -1,0 +1,1 @@
+* Overall we were right on track this release. This time we did a better job avoiding procrastination. Looking forward to fall break and moving into actually training some models!
