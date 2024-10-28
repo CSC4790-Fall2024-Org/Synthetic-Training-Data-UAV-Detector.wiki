@@ -3,3 +3,4 @@
 * 09/13 met with Dr. Margapuri from 1120-1150. Agreed to set 1135 Fridays as regular meeting time
 * 09/27 met with Dr. Margapuri from 1135-1150. He was pleased with our progress. We discussed some of the models in more detail and he recommended changing our image sizes; we'd been generating them in 1024x1024 and he recommended 224x224. The size he recommended contains roughly 1/25 as many pixels as the old ones and therefore allow us to generate them in larger batches that take less time. 
 * 10/04 met with Dr. Margapuri from 1135-1150. Discussed our research methodology. 
+* 10/11 met with Dr. Margapuri at usual time. There was not much to discuss, with midterms that week we did not do very much that week. 
