@@ -5,3 +5,4 @@
 * 10/04 met with Dr. Margapuri from 1135-1150. Discussed our research methodology. 
 * 10/11 met with Dr. Margapuri at usual time. There was not much to discuss, with midterms that week we did not do very much that week. 
 * 10/25 Usual time. discussed plans to do zero shot tests in greater detail. 
+* 11/08 Usual time. We discussed the progress we'd made during the week and the logistics of writing our paper. We recognize a need to pick up the pace a little bit, with the deadlines rapidly approaching.
