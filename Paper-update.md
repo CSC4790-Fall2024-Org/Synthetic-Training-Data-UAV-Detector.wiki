@@ -1,0 +1,1 @@
+We are starting work on the writeup/paper today November 11. All work for it will be in this [Google Drive folder](https://drive.google.com/drive/folders/1X4gYvbqvd-L_7Q29fNiaqdrjtXh-2Tw8?usp=sharing).
