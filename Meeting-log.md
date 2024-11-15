@@ -6,4 +6,7 @@
 * 10/11 met with Dr. Margapuri at usual time. There was not much to discuss, with midterms that week we did not do very much that week. 
 * 10/25 Usual time. discussed plans to do zero shot tests in greater detail. 
 * 11/08 Usual time. We discussed the progress we'd made during the week and the logistics of writing our paper. We recognize a need to pick up the pace a little bit, with the deadlines rapidly approaching.
-* 11/15: Dr. Margapuri says these results are "groundbreaking." He suggests we make an earnest effort to present it at a small conference. He says he knew synthetic data works, but had not heard of our 'augmented data' hybrid approach. he'd never seen a synthetic-data trained model work this well. 
+* 11/15: Dr. Margapuri says these results are "groundbreaking." He suggests we make an earnest effort to present it at a small conference. He says he knew synthetic data works, but had not heard of our 'augmented data' hybrid approach. he'd never seen a synthetic-data trained model work this well. he suggested a number of changes to the title of our working paper if we want to play the citations/reads game. 
+
+**Expand two different models possibly - would be nice but recognizes we don't have time
+**Expand testing set
