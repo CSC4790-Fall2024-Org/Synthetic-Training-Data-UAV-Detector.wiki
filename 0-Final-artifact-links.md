@@ -1,1 +1,2 @@
-hi
+* [Lightning Talk Slides](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/UAS%20Detector.pptx)
+* [Abstract](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/abstract/UAS%20Detector.txt)
